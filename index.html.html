@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>تدريب المقام اليومي</title>
+<meta name="claude:search" content="صفحة تدريب يومي على المقامات الشرقية. تعرض مقام اليوم من بين 14 مقاماً شرقياً (بياتي وراست وحجاز وسيكاه وصبا وعجم ونكريز وغيرها) ودرجاته بالأرباع، وتشغّل صعوداً وهبوطاً بصوت يشبه العود، بخلفية رسم عود دافئة، مع نموذج تقسيمة (ارتجال) وهيكل مراحلها وأسماء نغمات السلم، وتشغيل آلي لصعود وهبوط على كل القرارات، ونغمة مرجعية مستمرة للضبط وعدّاد أيام الالتزام. تشبه تطبيقات تدريب الأذن الموسيقية.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+:root{--glow:#f1d6b0;--bg:#faf6ef;--card:#fff;--ink:#2a2118;--mute:#7a6a58;--acc:#9c4a1a;--acc2:#f0e1d0;--line:#e6d9c8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--glow:#4a3320;--bg:#1b1611;--card:#262019;--ink:#f1e7d8;--mute:#a8998a;--acc:#e6925a;--acc2:#3a2e22;--line:#3a3025}}
+:root[data-theme="dark"]{--glow:#4a3320;--bg:#1b1611;--card:#262019;--ink:#f1e7d8;--mute:#a8998a;--acc:#e6925a;--acc2:#3a2e22;--line:#3a3025}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 85% 0%,var(--glow),transparent 60%),var(--bg);background-attachment:fixed;color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;line-height:1.6}
+main{max-width:480px;margin:0 auto;padding:16px;position:relative;z-index:1}
+.bg{position:fixed;left:50%;bottom:-18vh;width:min(120vw,560px);transform:translateX(-50%) rotate(-18deg);color:var(--acc);opacity:.2;pointer-events:none;z-index:0}
+h1{font-size:15px;color:var(--mute);font-weight:600;margin:4px 0 12px}
+.card{background:var(--card);background:color-mix(in srgb,var(--card) 84%,transparent);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.name{font-size:34px;font-weight:700;color:var(--acc);margin:0}
+.sub{color:var(--mute);font-size:14px;margin:2px 0 12px}
+.notes{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;direction:ltr;margin:8px 0}
+.n{border:1px solid var(--line);background:var(--acc2);color:var(--ink);border-radius:10px;padding:8px 0;font-size:15px;font-weight:600;text-align:center;cursor:pointer;font-family:inherit}
+.n small{display:block;font-size:10px;color:var(--acc);font-weight:500;min-height:14px}
+.n .nm{color:inherit;font-size:11px;font-weight:700;min-height:0;margin-bottom:2px}
+.n.on{background:var(--acc);color:#fff}.n.on small{color:#fff}
+button{font-family:inherit}
+.btn{width:100%;border:0;border-radius:12px;padding:14px;font-size:17px;font-weight:600;background:var(--acc);color:#fff;margin-top:8px;cursor:pointer}
+.btn.alt{background:var(--acc2);color:var(--ink)}
+.btn.on{outline:3px solid var(--acc)}
+.row{display:flex;gap:8px;align-items:center;margin-top:10px}
+.row label{font-size:14px;color:var(--mute)}
+select{flex:1;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px;font-family:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 12px;border-radius:999px;font-size:14px;cursor:pointer}
+.chip.sel{background:var(--acc);color:#fff;border-color:var(--acc)}
+.ex{font-size:16px}.mute{color:var(--mute);font-size:13px}
+ol{padding-inline-start:22px;margin:8px 0}li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<svg class="bg" viewBox="0 0 200 400" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M100 205C40 205 18 282 34 332C50 380 150 380 166 332C182 282 160 205 100 205Z" fill="currentColor" fill-opacity=".35"/>
+<path d="M100 216C52 216 34 282 46 326C58 366 142 366 154 326C166 282 148 216 100 216Z"/>
+<circle cx="100" cy="290" r="23"/><circle cx="100" cy="290" r="16"/><circle cx="100" cy="290" r="9"/>
+<path d="M100 262V318M72 290H128M80 270L120 310M120 270L80 310" stroke-width=".7"/>
+<path d="M68 340H132" stroke-width="5"/>
+<rect x="87" y="62" width="26" height="146" fill="currentColor" fill-opacity=".5"/>
+<path d="M85 66L115 66L124 22L96 6Z" fill="currentColor" fill-opacity=".5"/>
+<g stroke-width=".8"><path d="M91 64L76 340M95 64L84 340M99 64L92 340M103 64L108 340M107 64L116 340M111 64L124 340"/></g>
+<g fill="currentColor" stroke="none"><circle cx="83" cy="58" r="3"/><circle cx="83" cy="46" r="3"/><circle cx="83" cy="34" r="3"/><circle cx="117" cy="52" r="3"/><circle cx="118" cy="40" r="3"/><circle cx="119" cy="28" r="3"/></g>
+</svg>
+<main>
+<h1>🎶 تدريب فهيم اليومي لحفظ المقامات الشرقية</h1>
+<div class="card">
+  <p class="mute" id="tag" style="margin:0"></p>
+  <p class="name" id="mname"></p>
+  <p class="sub" id="mdesc"></p>
+  <div class="notes" id="notes"></div>
+  <p class="mute">اضغط على أي درجة تسمعها. اسم النغمة فوق كل درجة، والـ ½♭ معناها ربع تون أوطى، و½♯ ربع تون أعلى.</p>
+  <button class="btn" id="play">▶ صعود وهبوط</button>
+  <button class="btn" id="auto">صعود وهبوط على القرارات المتنوعة</button>
+  <p class="mute" id="autost" style="margin:6px 0 0;text-align:center"></p>
+  <button class="btn alt" id="drone">🔈 النغمة المرجعية (القرار)</button>
+  <div class="row"><label for="tonic">القرار</label>
+    <select id="tonic">
+      <option value="261.63">دو (C)</option>
+      <option value="293.66" selected>ري (D)</option>
+      <option value="329.63">مي (E)</option>
+      <option value="349.23">فا (F)</option>
+      <option value="392.00">صول (G)</option>
+      <option value="440.00">لا (A)</option>
+      <option value="493.88">سي (B)</option>
+    </select>
+  </div>
+</div>
+<div class="card">
+  <b>تمرين اليوم</b>
+  <p class="ex" id="ex"></p>
+  <button class="btn" id="done">✓ خلّصت تدريب النهارده</button>
+  <p class="mute" id="streak" style="text-align:center;margin:8px 0 0"></p>
+</div>
+<div class="card">
+  <b>تقسيمة على المقام</b>
+  <p class="mute" style="margin:4px 0">هيكل بسيط للارتجال، امشي عليه مرحلة مرحلة:</p>
+  <ol id="tq"></ol>
+  <p class="mute" id="tqnote"></p>
+  <button class="btn alt" id="tqplay">▶ اسمع نموذج تقسيمة</button>
+  <p class="mute">النموذج هيكل تعليمي مبسّط على درجات المقام، مش تقسيمة كاملة. جرّب تقلّده بالعود وبعدين غيّر فيه بإحساسك.</p>
+</div>
+<div class="card">
+  <b>مقامات تانية</b>
+  <div class="chips" id="chips" style="margin-top:8px"></div>
+</div>
+<p class="mute">لو مفيش صوت على الآيفون: شغّل صوت الجهاز وتأكد إن زرار الصامت (Silent) مقفول. الأرباع تقريبية بنظام 24 ربع تون، وبتختلف شوية من عازف لعازف.</p>
+</main>
+<script>
+var M=[
+{n:"بياتي",d:"ثلث ونص ربع تون على الدرجة التانية",c:[0,150,300,500,700,800,1000,1200],ex:"اطلع وانزل على المقام ببطء. وقّف على الدرجة التانية (½) وخليها تتهز شوية، وارجع للقرار. خد بالك من نغمة الدرجة التانية: لازم تكون أوطى من نص تون."},
+{n:"راست",d:"الأصل اللي بتتقاس عليه المقامات",c:[0,200,350,500,700,900,1050,1200],ex:"اعزف الجنس الأول (أول 5 نغمات). ركّز على الدرجة التالتة (½): بتكون بين المي بيمول والمي الطبيعي. اعمل جملة قصيرة تنتهي على القرار."},
+{n:"حجاز",d:"فيه مسافة ثانية زائدة بين الدرجة التانية والتالتة",c:[0,100,400,500,700,800,1000,1200],ex:"اتمرن على القفزة بين الدرجة التانية والتالتة وخليها مظبوطة. اعمل ارتجال بسيط 4 مازورات وارجع للقرار."},
+{n:"سيكاه",d:"بيبدأ من نغمة فيها ربع تون",c:[0,150,350,550,700,850,1050,1200],ex:"ابدأ من القرار (½) وخليه نقطة الارتكاز. اعزف 3 نغمات بس: القرار والتانية والتالتة، وكرر بترتيب مختلف."},
+{n:"نهاوند",d:"قريب من الماينر الغربي",c:[0,200,300,500,700,800,1000,1200],ex:"اعزف المقام وبعدين اتمرن على جملة بتنزل من الدرجة الخامسة للقرار. اسمع الفرق بينه وبين الكرد."},
+{n:"صبا",d:"حزين، وفيه ربع تون على الدرجة التانية",c:[0,150,300,400,700,800,1000,1200],ex:"ركّز على أول 4 نغمات بس. اعزف الدرجة التانية (½) بعدها التالتة وقف على الرابعة، وحس بالشجن."},
+{n:"كرد",d:"بيشبه نهاوند بس تانيته نص تون",c:[0,100,300,500,700,800,1000,1200],ex:"اعزف المقام وانتبه لنص التون الأول. اعمل جملة بتنزل للقرار على 4 نغمات."},
+{n:"عجم",d:"زي الميجر الغربي (ويشبه ماهور وجهاركاه)",c:[0,200,400,500,700,900,1100,1200],ex:"اعزف المقام صعود وهبوط وقارن صوته بالراست: الفرق في الدرجة التالتة والسابعة. اعمل جملة تنتهي على القرار."},
+{n:"نكريز",d:"فيه ثانية زائدة بين الدرجة 3 و4",c:[0,200,300,600,700,900,1000,1200],ex:"اتمرن على القفزة بين الدرجة التالتة والرابعة وخليها نضيفة. وقّف على الخامسة وارجع للقرار."},
+{n:"نوا أثر",d:"فيه ثانيتين زايدتين، حزين وغني",c:[0,200,300,600,700,800,1100,1200],ex:"اعزف الجنس الأول زي النكريز، وبعدين اتمرن على القفزة بين الدرجة 6 و7 واسمع الفرق."},
+{n:"حجاز كار",d:"حجاز بقفلة قوية وأوج عالي",c:[0,100,400,500,700,800,1100,1200],ex:"ركّز على القفزتين: بين التانية والتالتة، وبين السادسة والسابعة. اعمل جملة قصيرة وقفّل على القرار."},
+{n:"سوزناك",d:"راست من تحت وحجاز من فوق",c:[0,200,350,500,700,800,1100,1200],ex:"اعزف أول 5 نغمات كراست (التالتة ½)، وبعدين اتحول للحجاز من الدرجة الخامسة. حس بالتحويلة."},
+{n:"بياتي شوري",d:"بياتي من تحت وحجاز من فوق",c:[0,150,300,500,700,800,1100,1200],ex:"ابدأ بياتي عادي، وبعدين اتحول للحجاز من الدرجة الخامسة. حس بالتحويلة وارجع للقرار."},
+{n:"أثر كرد",d:"كرد من تحت ونوا أثر من فوق",c:[0,100,300,600,700,800,1100,1200],ex:"اعزف نص التون الأول زي الكرد، وبعدين اتمرن على الصعود للدرجة 4 المرفوعة. قارنه بالكرد العادي."}
+];
+var cur=0,ctx=null,droneNode=null,playing=false,timers=[];
+function $(i){return document.getElementById(i)}
+function todayIdx(){var t=new Date();return Math.floor(Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/86400000)%M.length}
+function tonic(){return parseFloat($("tonic").value)}
+function freq(c){return tonic()*Math.pow(2,c/1200)}
+function ac(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)()}if(ctx.state==="suspended")ctx.resume();return ctx}
+function pluck(f,dur){
+  var a=ac(),t=a.currentTime,g=a.createGain(),flt=a.createBiquadFilter();
+  flt.type="lowpass";flt.frequency.setValueAtTime(f*6,t);flt.frequency.exponentialRampToValueAtTime(f*1.5,t+dur);
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(0.5,t+0.01);g.gain.exponentialRampToValueAtTime(0.001,t+dur);
+  [["triangle",1],["sawtooth",1.003]].forEach(function(p){var o=a.createOscillator();o.type=p[0];o.frequency.value=f*p[1];var og=a.createGain();og.gain.value=p[0]==="sawtooth"?0.18:0.6;o.connect(og);og.connect(flt);o.start(t);o.stop(t+dur+0.05)});
+  flt.connect(g);g.connect(a.destination);
+}
+function lit(i){var el=$("notes").children;for(var k=0;k<el.length;k++)el[k].classList.toggle("on",k===i)}
+function stopSeq(){timers.forEach(clearTimeout);timers=[];playing=false;lit(-1);$("play").textContent="▶ صعود وهبوط";$("play").classList.remove("on");$("tqplay").textContent="▶ اسمع نموذج تقسيمة";$("tqplay").classList.remove("on");if(autoOn){autoOn=false;if(droneNode)toggleDrone()}$("auto").textContent="صعود وهبوط على القرارات المتنوعة";$("auto").classList.remove("on");$("autost").textContent=""}
+function playSeq(){
+  if(playing){stopSeq();return}
+  playing=true;$("play").textContent="■ إيقاف";$("play").classList.add("on");
+  var c=M[cur].c,seq=[0,1,2,3,4,5,6,7,6,5,4,3,2,1,0],step=620;
+  seq.forEach(function(i,k){timers.push(setTimeout(function(){pluck(freq(c[i]),1.4);lit(i)},k*step))});
+  timers.push(setTimeout(stopSeq,seq.length*step+800));
+}
+function toggleDrone(){
+  var b=$("drone");
+  if(droneNode){droneNode.g.gain.setTargetAtTime(0,ctx.currentTime,0.1);var n=droneNode;setTimeout(function(){n.o.forEach(function(o){o.stop()})},500);droneNode=null;b.classList.remove("on");b.textContent="🔈 النغمة المرجعية (القرار)";return}
+  var a=ac(),g=a.createGain();g.gain.value=0;g.connect(a.destination);
+  var os=[1,2].map(function(m,i){var o=a.createOscillator();o.type="sine";o.frequency.value=tonic()*m/2;var og=a.createGain();og.gain.value=i?0.15:0.35;o.connect(og);og.connect(g);o.start();return o});
+  g.gain.setTargetAtTime(0.4,a.currentTime,0.1);
+  droneNode={o:os,g:g};b.classList.add("on");b.textContent="🔊 وقّف النغمة المرجعية";
+}
+function render(){
+  var m=M[cur],box=$("notes");box.innerHTML="";
+  $("mname").textContent="مقام "+m.n;$("mdesc").textContent=m.d;$("ex").textContent=m.ex;renderTq(m);
+  $("tag").textContent=cur===todayIdx()?"مقام النهارده":"مقام للتدريب";
+  m.c.forEach(function(c,i){var b=document.createElement("button");b.className="n";b.innerHTML="<small class='nm'>"+nm(c)+"</small>"+(i+1)+"<small>"+(c%100===50?"½":"")+"</small>";b.onclick=function(){stopSeq();pluck(freq(c),1.6);lit(i);setTimeout(function(){lit(-1)},500)};box.appendChild(b)});
+  var ch=$("chips");ch.innerHTML="";
+  M.forEach(function(x,i){var b=document.createElement("button");b.className="chip"+(i===cur?" sel":"");b.textContent=x.n+(i===todayIdx()?" ★":"");b.onclick=function(){stopSeq();cur=i;render()};ch.appendChild(b)});
+}
+var TQ=[[0,.5],[1,.5],[0,.7],[2,.5],[1,.5],[0,1.2],[0,.4],[1,.4],[2,.4],[3,.6],[2,.4],[3,.4],[4,1],[3,.5],[2,.5],[1,.5],[0,1.2],[4,.4],[5,.4],[4,.4],[6,.6],[5,.4],[6,.4],[7,1],[6,.5],[5,.5],[4,.7],[3,.5],[2,.5],[3,.5],[2,.5],[1,.6],[2,.4],[1,.4],[0,2]];
+function playTq(){
+  var was=$("tqplay").classList.contains("on");
+  if(playing){stopSeq();if(was)return}
+  playing=true;$("tqplay").textContent="■ إيقاف";$("tqplay").classList.add("on");
+  var c=M[cur].c,t=0;
+  TQ.forEach(function(p){(function(i,at,d){timers.push(setTimeout(function(){pluck(freq(c[i]),Math.max(1.2,d*1.5));lit(i)},at*1000))})(p[0],t,p[1]);t+=p[1]+0.12});
+  timers.push(setTimeout(stopSeq,t*1000+1500));
+}
+function renderTq(m){
+  var S=["ابدأ من القرار: لفّ حواليه بين الدرجة 1 و3 وارجع استقر عليه.","اطلع للجنس الأول لحد الدرجة 4 ثم 5، وانزل بنغمات قصيرة.","اطلع للدرجة 6 و7 وللأوج (8)، وقف وطوّل النغمة.","انزل تدريجياً وخلّص بالقفلة على القرار."];
+  $("tq").innerHTML=S.map(function(s){return "<li>"+s+"</li>"}).join("");
+  var h=[];m.c.forEach(function(c,i){if(c%100===50)h.push(i+1)});
+  $("tqnote").textContent=h.length?"في مقام "+m.n+" انتبه لربع التون في الدرجة: "+h.join(" و"):"مقام "+m.n+" مفيهوش أرباع، فركّز على نضافة المسافات.";
+}
+var NAMES=["دو","دو½♯","ري♭","ري½♭","ري","ري½♯","مي♭","مي½♭","مي","فا½♭","فا","فا½♯","فا♯","صول½♭","صول","صول½♯","لا♭","لا½♭","لا","لا½♯","سي♭","سي½♭","سي","دو½♭"];
+function tUnits(){var f=tonic();return f<270?0:f<300?4:f<340?8:f<370?10:f<420?14:f<470?18:22}
+function nm(c){return NAMES[(tUnits()+Math.round(c/50))%24]}
+var autoOn=false;
+function setDrone(on){if(on&&!droneNode)toggleDrone();if(!on&&droneNode)toggleDrone()}
+function playAuto(){
+  var b=$("auto");
+  if(autoOn){stopSeq();return}
+  if(playing)stopSeq();
+  playing=true;autoOn=true;b.classList.add("on");b.textContent="■ إيقاف";
+  var sel=$("tonic"),k=0,step=620;
+  function runTonic(){
+    if(!autoOn)return;
+    timers=[];
+    sel.selectedIndex=k%sel.options.length;
+    render();
+    setDrone(false);setDrone(true);
+    var c=M[cur].c,steps=[],starts=[],r,i;
+    for(r=0;r<3;r++){starts.push(steps.length);for(i=r?1:0;i<8;i++)steps.push(i);for(i=6;i>=0;i--)steps.push(i)}
+    starts.forEach(function(s,r){timers.push(setTimeout(function(){$("autost").textContent="القرار: "+sel.options[sel.selectedIndex].text+" — المرة "+(r+1)+" من 3"},s*step+300))});
+    steps.forEach(function(i,n){timers.push(setTimeout(function(){pluck(freq(c[i]),1.4);lit(i)},n*step+300))});
+    timers.push(setTimeout(function(){k++;runTonic()},steps.length*step+1500));
+  }
+  runTonic();
+}
+function dkey(d){return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+function getStreak(){try{var s=JSON.parse(localStorage.getItem("maqam-streak")||"null");return s||{last:"",count:0}}catch(e){return {last:"",count:0}}}
+function showStreak(){var s=getStreak(),y=new Date();y.setDate(y.getDate()-1);
+  var alive=s.last===dkey(new Date())||s.last===dkey(y);
+  $("streak").textContent=alive&&s.count>0?"🔥 "+s.count+" يوم متتالي":"ابدأ سلسلة أيام التدريب النهارده";
+  $("done").disabled=s.last===dkey(new Date())}
+$("done").onclick=function(){var s=getStreak(),t=new Date(),y=new Date();y.setDate(y.getDate()-1);
+  if(s.last===dkey(t))return;
+  s.count=s.last===dkey(y)?s.count+1:1;s.last=dkey(t);
+  try{localStorage.setItem("maqam-streak",JSON.stringify(s))}catch(e){}
+  showStreak()};
+$("play").onclick=function(){playSeq()};
+$("drone").onclick=toggleDrone;
+$("tqplay").onclick=playTq;
+$("auto").onclick=playAuto;
+$("tonic").onchange=function(){if(droneNode){toggleDrone();toggleDrone()}stopSeq();render()};
+cur=todayIdx();render();showStreak();
+</script>
+</body>
+</html>
